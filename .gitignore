@@ -1,0 +1,26 @@
+# Keypairs — never commit these
+scripts/throwaway-keypair.json
+target/deploy/bonana_spike-keypair.json
+*.keypair.json
+**/*-keypair.json
+
+# Environment files — contain credentials
+.env
+**/.env
+
+# Vendored SDK — clone locally per README
+scripts/vendor/
+
+# Build artifacts
+target/
+node_modules/
+scripts/node_modules/
+scripts/dist/
+pool/dist/
+
+# Anchor test ledger
+.anchor/
+
+# OS
+.DS_Store
+Thumbs.db

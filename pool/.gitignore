@@ -1,0 +1,5 @@
+.env
+*.json.key
+pool-keypair.json
+node_modules/
+dist/

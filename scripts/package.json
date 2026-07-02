@@ -1,0 +1,22 @@
+{
+  "name": "bonana-spike-scripts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "spike": "tsx spike-deploy.ts"
+  },
+  "dependencies": {
+    "@arcium-hq/client": "0.10.4",
+    "@coral-xyz/anchor": "^0.30.1",
+    "@solana/web3.js": "^1.98.4",
+    "@sphalerite-foundry/zinc-ts-sdk": "file:./vendor/zinc-ts-sdk",
+    "bn.js": "^5.2.3"
+  },
+  "devDependencies": {
+    "tsx": "^4.22.3",
+    "typescript": "^5.4.5",
+    "@types/node": "^20.0.0",
+    "@types/bn.js": "^5.2.0"
+  }
+}

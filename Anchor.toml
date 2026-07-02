@@ -1,0 +1,21 @@
+[features]
+seeds = false
+skip-lint = false
+
+[programs.localnet]
+bonana_spike = "8ftxwDd8iXMMtX1wwZv12b98EWcKyhqeQzwfkPYM5PbT"
+zinc_pool = "CSWiW1E1n6LUdUsqnjZ6qaa9VhLijQYotvboT59ZJJ8j"
+
+[programs.mainnet]
+bonana_spike = "8ftxwDd8iXMMtX1wwZv12b98EWcKyhqeQzwfkPYM5PbT"
+zinc_pool = "CSWiW1E1n6LUdUsqnjZ6qaa9VhLijQYotvboT59ZJJ8j"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "Localnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/**/*.ts"
